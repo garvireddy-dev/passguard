@@ -23,3 +23,10 @@ Scanning or attacking systems that you don't own or don't have written permissio
 
 ## Note
 Don't scan or attack any system that is not yours or without written permission, it is illegal. I made this only for learning and run it on my own laptop.
+
+## Week 2 updates
+- shows entropy in bits
+- catches common words, sequences, repeated characters and years
+- run tests with `python -m pytest`
+
+My common password list is small, so it won't catch every weak word.

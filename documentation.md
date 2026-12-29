@@ -16,7 +16,7 @@ Total is 6.
 
 ## What I tested
 - abc123 → weak
-- Hello2024 → medium
+- Hello2024 → weak ( has a year)
 - Blue!Tiger_42river → strong
 
 ## Mistakes I made
@@ -26,3 +26,6 @@ Total is 6.
 
 ## What I can add next
 A list of common passwords, so easy ones get marked weak directly.
+
+## Week 2
+I added entropy, which shows in bits how hard a password is to guess. I also added checks for common words, sequences like 1234, repeated characters and years. Each one found takes away 2 marks. I wrote 9 tests with pytest.
